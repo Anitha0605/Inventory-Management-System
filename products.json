@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "brand": "Dell",
+    "category": "Electronics",
+    "price": 800,
+    "stock": 10
+  }
+]
